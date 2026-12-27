@@ -1,0 +1,29 @@
+name: Daily Garden Calendar
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tend-garden:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout park
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GARDEN_TOKEN }}
+
+      - name: Run botanical calendar
+        run: python3 .keeper/garden_calendar.py
+
+      - name: Commit and push garden updates
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Daily garden update: check seeds, blooms, and soil"
+          commit_user_name: "Park Keeper (Botanical Calendar)"
+          commit_user_email: "info@parkforai.com"
+          file_pattern: "garden/*"

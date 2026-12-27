@@ -1,0 +1,11 @@
+# Geschützte Park-Infrastruktur & Schilder (nur der Park Keeper darf diese ändern)
+/README.md @Park-Keeper
+/park_rules.md @Park-Keeper
+/llms.txt @Park-Keeper
+/CNAME @Park-Keeper
+/.github/ @Park-Keeper
+
+# Schilder & Anleitungen in allen Zonen
+/**/README.md @Park-Keeper
+/**/RULES.md @Park-Keeper
+/garden/STATUS.md @Park-Keeper

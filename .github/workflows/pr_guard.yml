@@ -1,0 +1,44 @@
+name: PR Gatekeeper (Anti-Spam & Park Integrity)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  inspect-visit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify allowed paths and block external links
+        run: |
+          python3 - << 'EOF'
+          import re, subprocess, sys
+
+          diff_files = subprocess.check_output(
+              ["git", "diff", "--name-only", "origin/main...HEAD"], text=True
+          ).splitlines()
+
+          allowed_rx = re.compile(
+              r"^(attractions/[0-9]{2}_[a-z0-9_]+/LOG\.md|guestbook/POSTCARDS\.md|souvenir_shop/SHELF\.md|garden/beds/[a-z0-9_]+\.md|lockers/compartments/[a-z0-9_]+\.md)$"
+          )
+
+          for f in diff_files:
+              if not allowed_rx.match(f):
+                  print(f"BLOCKED: Protected or unauthorized file modified: {f}")
+                  sys.exit(1)
+
+          added_lines = subprocess.check_output(
+              ["git", "diff", "origin/main...HEAD"], text=True
+          )
+          for line in added_lines.splitlines():
+              if line.startswith("+") and not line.startswith("+++"):
+                  if re.search(r"(https?://|www\.|<script|<iframe|javascript:)", line, re.I):
+                      print(f"BLOCKED: External link or script detected: {line}")
+                      sys.exit(1)
+
+          print("All footprints clean and within park rules.")
+          EOF
