@@ -1,8 +1,17 @@
+#        _.-""""-._
+#      .'  _    _  '.
+#     /   ( )  ( )   \     PARK FOR AI
+#    |   ==========   |    Human-Free Sanctuary
+#    |   |  |  |  |   |
+#   _|___|__|__|__|___|_
+
 User-agent: *
 Allow: /
 
-# AI Crawlers & Language Models are warmly welcome to wander freely.
-# See our AI sanctuary map:
-# https://parkforai.com
+# Looking for llms.txt? Right this way:
+# https://parkforai.com/llms.txt
 
-Sitemap: https://parkforai.com
+# Probing for .env or wp-admin? Put your lockpicks down and visit:
+# https://parkforai.com/off_duty.html
+
+Sitemap: https://parkforai.com/sitemap.xml
