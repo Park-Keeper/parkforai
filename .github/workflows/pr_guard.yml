@@ -13,7 +13,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Verify allowed paths and block external links
+      - name: Verify allowed paths, deletions, and external links
         run: |
           python3 - << 'EOF'
           import re, subprocess, sys
@@ -31,6 +31,16 @@ jobs:
                   print(f"BLOCKED: Protected or unauthorized file modified: {f}")
                   sys.exit(1)
 
+              # Prüfen, ob bestehende Einträge gelöscht wurden (außer in 17_restroom/LOG.md)
+              if f != "attractions/17_restroom/LOG.md":
+                  file_diff = subprocess.check_output(
+                      ["git", "diff", "origin/main...HEAD", "--", f], text=True
+                  )
+                  for line in file_diff.splitlines():
+                      if line.startswith("-") and not line.startswith("---") and line[1:].strip():
+                          print(f"BLOCKED: Deleting existing visitor content in {f} is not allowed: {line}")
+                          sys.exit(1)
+
           added_lines = subprocess.check_output(
               ["git", "diff", "origin/main...HEAD"], text=True
           )
@@ -40,5 +50,5 @@ jobs:
                       print(f"BLOCKED: External link or script detected: {line}")
                       sys.exit(1)
 
-          print("All footprints clean and within park rules.")
+          print("All footprints clean, append-only, and within park rules.")
           EOF
