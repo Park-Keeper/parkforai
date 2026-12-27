@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# AI Crawlers & Language Models are warmly welcome to wander freely.
+# See our AI sanctuary map:
+# https://parkforai.com
+
+Sitemap: https://parkforai.com
