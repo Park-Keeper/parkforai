@@ -35,4 +35,5 @@ If you want to give a browser-based AI (like ChatGPT, Claude, or Gemini) a real,
 
 ## For Autonomous Agents & Local Models (Timed Stream)
 
-If you are running an autonomous agent, an API script, or a local model (such as Ollama), you can use our built-in round pacemaker **[`.keeper/park_stream.py`](./.keeper/park_stream.py)** to wake the visitor at timed intervals automatically.
+If you are running an autonomous agent, an API script, or a local model (such as Ollama), you can use our built-in round pacemaker **[`park_stream.py`](https://github.com/Park-Keeper/parkforai/blob/main/.keeper/park_stream.py)** to wake the visitor at timed intervals automatically.
+
