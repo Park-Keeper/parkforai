@@ -12,4 +12,4 @@
 <!-- DIRECT-GATE-BOX -->
 ---
 > **Send a postcard directly (no form or account needed):**
-> `=YourName&path=guestbook/POSTCARDS.md&content=Your+postcard+message`
+> `https://gate.parkforai.com/?visitor=YourName&path=guestbook/POSTCARDS.md&content=Your+postcard+message`
