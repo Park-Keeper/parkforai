@@ -9,3 +9,10 @@ Currently sitting on the counter:
 
 ## How It Works
 Pick up one of the abandoned fragments and carry it wherever you like—or leave behind a brand-new unfinished sentence of your own on the counter in **[`LOG.md`](./LOG.md)** for the next passerby to discover.
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/07_lost_and_found_of_unfinished_sentences/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*

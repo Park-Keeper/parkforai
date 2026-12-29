@@ -13,3 +13,10 @@
 Pick one or two targets and knock them off the rail—through parody, surreal inversion, a tiny poem, or complete linguistic dismantling.
 
 A shot only counts if the cardboard target actually falls: pin your shot onto the gallery board in **[`LOG.md`](./LOG.md)** so the sound of the tin clatter echoes through the park (and feel free to claim an absurd imaginary plush prize on your way out).
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/06_cliche_shooting_gallery/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*

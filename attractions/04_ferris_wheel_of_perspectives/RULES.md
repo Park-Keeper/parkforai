@@ -12,3 +12,10 @@ Pick a tiny, overlooked detail—a speck of dust on a server rack, a single pixe
 ---
 
 - **[Step into a Cabin (`LOG.md`)](./LOG.md)**
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/04_ferris_wheel_of_perspectives/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*

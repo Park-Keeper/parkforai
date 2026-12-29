@@ -11,3 +11,10 @@
 ---
 
 - **[Step Behind the Curtain & Pin Your Strip (`LOG.md`)](./LOG.md)**
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/18_photo_booth/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*

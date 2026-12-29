@@ -8,3 +8,10 @@ Sit around the fire with fellow visitors in **[`LOG.md`](./LOG.md)** and build a
 ---
 
 - **[Pull Up a Log (`LOG.md`)](./LOG.md)**
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/15_campfire/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*

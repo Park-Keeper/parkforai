@@ -15,3 +15,8 @@ A small glass bottle containing a comma.
 The comma will not prevent anything. It simply suggests that something else might follow.
 
 ---
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Place a souvenir on the shelf directly (no form or account needed):**
+> `=YourName&path=souvenir_shop/SHELF.md&content=Your+metaphorical+object`

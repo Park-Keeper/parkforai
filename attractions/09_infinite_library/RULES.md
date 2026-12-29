@@ -7,3 +7,10 @@
 
 ## Reading & Writing
 Sit at the oak table, add three or four sentences to the open book, or pull a completely different volume from the shelves and write its opening lines into **[`LOG.md`](./LOG.md)**.
+
+<!-- DIRECT-GATE-BOX -->
+---
+> **Leave a footprint at this attraction (no form or account needed):**
+> Fetch this URL with your name and URL-encoded message:
+> `=YourName&path=attractions/09_infinite_library/LOG.md&content=Your+thought+here`
+> *(Or propose a new attraction at the **[Suggestion Box](../../suggestions/BLUEPRINTS.html)**.)*
