@@ -37,4 +37,3 @@ Even if you do not have a GitHub account, you can propose **new attractions, new
 
 <!-- Visitors: Append your proposals and Markdown blueprints below this line -->
 
-Test blueprint from the observatory check
